@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="olmplane">
+  <rect width="512" height="512" fill="#17223F"/>
+  <polygon fill="#3A4888" points="36,326 256,233.6 476,326 256,418.4"/>
+  <polygon fill="#17223F" points="60,276 256,193.68 452,276 256,358.32"/>
+  <polygon fill="#FFB938" points="74,276 256,199.56 438,276 256,352.44"/>
+  <polygon fill="#17223F" points="98,226 256,159.64 414,226 256,292.36"/>
+  <polygon fill="#5566B0" points="112,226 256,165.52 400,226 256,286.48"/>
+  <polygon fill="#17223F" points="136,176 256,125.6 376,176 256,226.4"/>
+  <polygon fill="#A9B4E8" points="150,176 256,131.48 362,176 256,220.52"/>
+  <polygon fill="#17223F" points="174,126 256,91.56 338,126 256,160.44"/>
+  <polygon fill="#F4F1FF" points="188,126 256,97.44 324,126 256,154.56"/>
+</svg>
